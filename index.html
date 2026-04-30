@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Real-Time Chat Application</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<div class="background-blob blob-1"></div>
+	<div class="background-blob blob-2"></div>
+	<div class="background-blob blob-3"></div>
+
+	<div class="main-wrapper">
+		<!-- Info Section -->
+		<div class="info-section">
+			<div class="info-content">
+				<h2>💬 Real-Time Chat</h2>
+				<p class="info-description">Connect instantly with others</p>
+				<div class="feature-list">
+					<div class="feature-item">✨ Live messaging</div>
+					<div class="feature-item">👥 Multi-user chat</div>
+					<div class="feature-item">⚡ Instant delivery</div>
+					<div class="feature-item">🌐 Web-based</div>
+				</div>
+			</div>
+		</div>
+
+		<!-- Chat Container -->
+		<div class="container">
+			<div class="header">
+				<div class="header-content">
+					<h1>💬 Chat Room</h1>
+					<p class="header-subtitle">Join the conversation</p>
+				</div>
+			</div>
+			
+			<div class="messages" id="messagesContainer">
+				<div class="welcome-message">
+					<div class="welcome-icon">👋</div>
+					<div class="welcome-text">Welcome to the chat!</div>
+					<div class="welcome-subtext">Start typing to begin</div>
+				</div>
+			</div>
+			
+			<div class="status disconnected" id="status">🔄 Connecting...</div>
+			
+			<div class="input-area">
+				<div class="input-wrapper">
+					<input 
+						type="text" 
+						id="usernameInput" 
+						placeholder="Your name"
+						value="User"
+						maxlength="20"
+						class="username-input"
+					>
+				</div>
+				<div class="message-input-wrapper">
+					<input 
+						type="text" 
+						id="messageInput" 
+						placeholder="✨ Type something..."
+						autocomplete="off"
+						class="message-input"
+					>
+				</div>
+				<button id="sendButton" class="send-btn">
+					<span class="send-icon">📤</span>
+				</button>
+			</div>
+		</div>
+	</div>
+
+	<script src="app.js"></script>
+</body>
+</html>
